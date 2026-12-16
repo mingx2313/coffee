@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/',
+  // STATIC_BASE builds for mingchew.com/works/aether-brew/
+  base: process.env.STATIC_BASE || '/',
   plugins: [
     react(),
     tailwindcss(),
